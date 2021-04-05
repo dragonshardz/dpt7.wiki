@@ -4,10 +4,10 @@
 
 [insert hammer recipe pic]
 
-  Then, right click the table with your new hammer and it turns into a Tetra Workbench! The Tetra Workbench does everything a normal crafting table does 
-  except spit out your items when you finish crafting - a definite plus! You then make each part of your tools separately - for example, you can have a 
-  wooden shaft but a stone hammerhead! You can mix and match parts to your heart's content.
+  Then, right click the table with your new hammer and it turns into a Tetra Workbench! Just stick a "normal" tool into it and you can then swap each part out - for example, you can have a wooden shaft but a stone hammerhead! Or a cactus handle with a slime blade (you weirdo) You can mix and match parts to your heart's content.
 
 * Normally, Minecraft treats different colors of stone differently - diorite, granite, sandstone, cobblestone, et cetera. Here, they're interchangable! One stone block is as good as another. Make a granite hammer or a stone sword to teach monsters how to die-oh-right, it's up to you!
 
 That's all you need to know to not run into trouble on your first day! Go forth and have fun! If you want some more advanced tips and tricks though, [read on](temp)!
+
+Otherwise check out [this page](https://github.com/dragonshardz/dpt7/wiki/I-N-S-P-I-R-A-T-I-O-N) for some Pack Highlights!
