@@ -6,6 +6,6 @@ Our server runs quite a few mods, which means there's more to do, and also that 
 
 * Normally, Minecraft treats different colors of stone differently - diorite, granite, sandstone, cobblestone, et cetera. Here, they're interchangable! One stone block is as good as another. Make a granite hammer or a stone sword to teach monsters how to die-oh-right, it's up to you!
 
-That's all you need to know to not run into trouble on your first day! Go forth and have fun! If you want some more advanced tips and tricks though, [read on](temp)!
+That's all you need to know to not run into trouble on your first day! Go forth and have fun! If you want some more advanced tips and tricks though, [read on](https://github.com/dragonshardz/dpt7/wiki/Advanced-Class)!
 
 Otherwise check out [this page](https://github.com/dragonshardz/dpt7/wiki/I-N-S-P-I-R-A-T-I-O-N) for some Pack Highlights!
