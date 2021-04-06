@@ -2,7 +2,7 @@ This page serves as a showcase of some of the cool things you can do in our pack
 
 Dehumanize yourself and face to Wonka:
 
-https://www.youtube.com/watch?v=jDIuWv7ROi8
+[![This is Create.](https://i.imgur.com/ewhC9Uk.png)](https://www.youtube.com/embed/jDIuWv7ROi8 "This is Create.")
 
 Make new friends and influence people:
 
